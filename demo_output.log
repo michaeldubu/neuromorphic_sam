@@ -1,0 +1,166 @@
+2025-10-15 10:35:04,939 - NeuroConcept - INFO - NeuroConcept initialized with 21511681 parameters
+Traceback (most recent call last):
+  File "/home/michael/Desktop/SAAAM_LLC/SAAAM_DEV_AREA/PYTHON/neuromorphic_sam/demo_neuromorphic.py", line 265, in main
+    demonstrate_pattern_recognition(model)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/michael/Desktop/SAAAM_LLC/SAAAM_DEV_AREA/PYTHON/neuromorphic_sam/demo_neuromorphic.py", line 159, in demonstrate_pattern_recognition
+    concept_ids = model.process_text(phrase)
+  File "/home/michael/Desktop/SAAAM_LLC/SAAAM_DEV_AREA/PYTHON/neuromorphic_sam/neuromorphicSAM.py", line 1165, in process_text
+    concept_ids = self.segmenter(
+        char_tensor,
+        modality=self.current_modality
+    )
+  File "/home/michael/SAM/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/michael/SAM/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/michael/Desktop/SAAAM_LLC/SAAAM_DEV_AREA/PYTHON/neuromorphic_sam/neuromorphicSAM.py", line 505, in forward
+    seq_segments, seq_concepts = self._extract_segments(
+                                 ~~~~~~~~~~~~~~~~~~~~~~^
+        char_sequence[b],
+        ^^^^^^^^^^^^^^^^^
+        char_embeds[b],
+        ^^^^^^^^^^^^^^^
+        boundary_spikes[b]
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/michael/Desktop/SAAAM_LLC/SAAAM_DEV_AREA/PYTHON/neuromorphic_sam/neuromorphicSAM.py", line 539, in _extract_segments
+    concept_id = self._get_concept_for_segment(segment, char_embeds[start:end])
+  File "/home/michael/Desktop/SAAAM_LLC/SAAAM_DEV_AREA/PYTHON/neuromorphic_sam/neuromorphicSAM.py", line 583, in _get_concept_for_segment
+    self.concept_memory.meaning_vectors[concept_id] = F.normalize(segment_meaning, dim=0)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+RuntimeError: The expanded size of the tensor (512) must match the existing size (1024) at non-singleton dimension 0.  Target sizes: [512].  Tensor sizes: [1024]
+
+================================================================================
+  🚀 NeuromorphicSAM Demonstration
+================================================================================
+
+Initializing neuromorphic system with spiking neural dynamics...
+This may take a moment...
+
+Using device: cuda
+Model initialized with 21,511,681 parameters
+
+================================================================================
+  🧠 Concept Learning & Pattern Recognition
+================================================================================
+
+Processing input sequences to form concepts...
+
+Input: 'neural networks'
+  → Generated 8 concepts
+  → Segmented into 8 parts
+     • Concept 110: 'n'
+     • Concept (multi): 'eu'
+     • Concept (multi): 'ra'
+     • Concept (multi): 'l '
+     • Concept (multi): 'net'
+
+Input: 'neural pathways'
+  → Generated 7 concepts
+  → Segmented into 7 parts
+     • Concept 110: 'n'
+     • Concept (multi): 'eu'
+     • Concept (multi): 'ra'
+     • Concept (multi): 'l p'
+     • Concept (multi): 'ath'
+
+Input: 'networks are powerful'
+  → Generated 10 concepts
+  → Segmented into 10 parts
+     • Concept 110: 'n'
+     • Concept (multi): 'et'
+     • Concept (multi): 'wo'
+     • Concept (multi): 'rks'
+     • Concept (multi): ' a'
+
+Input: 'deep learning'
+  → Generated 7 concepts
+  → Segmented into 7 parts
+     • Concept 100: 'd'
+     • Concept (multi): 'ee'
+     • Concept (multi): 'p l'
+     • Concept (multi): 'ear'
+     • Concept (multi): 'ni'
+
+Input: 'learning systems'
+  → Generated 7 concepts
+  → Segmented into 7 parts
+     • Concept 108: 'l'
+     • Concept (multi): 'ear'
+     • Concept (multi): 'nin'
+     • Concept (multi): 'g s'
+     • Concept (multi): 'ys'
+
+Input: 'quantum computing'
+  → Generated 10 concepts
+  → Segmented into 10 parts
+     • Concept 113: 'q'
+     • Concept (multi): 'ua'
+     • Concept (multi): 'nt'
+     • Concept (multi): 'um'
+     • Concept (multi): ' co'
+
+Input: 'computing power'
+  → Generated 9 concepts
+  → Segmented into 9 parts
+     • Concept (multi): 'co'
+     • Concept (multi): 'mp'
+     • Concept (multi): 'uti'
+     • Concept (multi): 'ng'
+     • Concept (multi): ' p'
+
+Total concepts formed: 128
+  - Character concepts: 128
+  - Merged concepts: 0
+  - Semantic concepts: 0
+
+================================================================================
+  ⚡ Spiking Neural Dynamics
+================================================================================
+
+Analyzing spike patterns for: 'consciousness emerges from neural activity'
+
+Neural processing complete:
+  • Concepts activated: 42
+  • Mean membrane potential: 0.0000
+  • Peak membrane potential: 0.0000
+  • Active concepts above threshold: 0
+
+Strongest activations:
+  • 'c' - Potential: 0.0000, Freq: 1
+  • 'o' - Potential: 0.0000, Freq: 1
+  • 'n' - Potential: 0.0000, Freq: 5
+  • 's' - Potential: 0.0000, Freq: 1
+  • 'c' - Potential: 0.0000, Freq: 1
+
+================================================================================
+  🔍 Pattern Recognition & Concept Relationships
+================================================================================
+
+Training on related AI/ML phrases...
+
+  ✓ Processed: 'artificial intelligence'
+  ✓ Processed: 'machine learning'
+  ✓ Processed: 'deep neural networks'
+  ✓ Processed: 'cognitive computing'
+  ✓ Processed: 'neural architectures'
+
+Testing pattern recognition on new inputs:
+
+Input: 'artificial neural systems'
+  → Activated 12 concepts
+     • 'a'
+     • 'rti'
+     • 'fi'
+
+Input: 'deep cognitive networks'
+  → Activated 12 concepts
+     • 'd'
+     • 'ee'
+     • 'p '
+
+
+❌ Error during demonstration: The expanded size of the tensor (512) must match the existing size (1024) at non-singleton dimension 0.  Target sizes: [512].  Tensor sizes: [1024]
